@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="card.css">
+  <title>Interactive card details form</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Red+Hat+Text:ital,wght@0,300..700;1,300..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+<nav class="wrapper">
+<div class="side-section">
+<img src="images/bg-main-desktop.png">
+<div class="cards">
+<div class="first-card">
+<img  width="300px" src="images/bg-card-front.png">
+<div class="logo"> <img src="images/card-logo.svg"> </div>
+<div class="card-number">951 6489 6389 101E</div>
+<div class="card-name">FELICIA LEIRE</div>
+<div class="card-expiry">09/27</div>
+</div>
+<div class="second-card">
+<img width="300px" src="images/bg-card-back.png">
+<div class="card-cvc">123</div>
+</div>
+</div>
+</div>
+
+<main class="main-section">
+<div class="form-container">
+  <!---form--->
+<label class="form-name" for="card-name">CARDHOLDER NAME</label>
+<input type="text" id="ch" placeholder="e.g. felicia leire">
+<label  class="form-number" for="card-number">CARD NUMBER</label>
+<input type="text" id="cn" placeholder="e.g. 1234 5678 9012 3456">
+<p class="number-error">Wrong format,numbers only</p>
+<div class="exp-date">
+  <div class="exp-content">
+    <label>EXP. DATE (MM/YY)</label>
+
+    <div class="date-inputs">
+      <input type="text" placeholder="MM" maxlength="2" class="month">
+      <input type="text" placeholder="YY" maxlength="2" class="year">
+    </div>
+    <p class="date-error">Can't be blank</p>
+  </div>
+
+  <div class="cvc">
+    <label>CVC</label>
+    <input type="text" placeholder="e.g. 123"  maxlength="3" class="cvc-input">
+    <p class="cvc-error">Can't be blank</p>
+  </div>
+</div>
+<button type="button"  class="confirm-btn">Confirm</button>
+</div>
+
+<div class="thank">
+<img width="50px"     src="images/icon-complete.svg">
+<h1>THANK YOU!</h1>
+<p>We've added your card details</p>
+<button class="continue-btn">Continue</button>
+</div>
+</main>
+</nav>
+ <script src="card.js"></script>
+</body>
+</html>
